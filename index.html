@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Noisette Pâtisserie | Postres de autor en San Salvador</title>
+  <meta name="description" content="Pâtisserie de autor en San Salvador desde 2014. Tartas, cannoli y postres franceses por encargo, con pick-up y delivery por zonas. Pide por WhatsApp.">
+
+  <!-- Open Graph — preview en WhatsApp / redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://noisette-patisserie.netlify.app/">
+  <meta property="og:title" content="Noisette Pâtisserie — Postres de autor, hechos a mano">
+  <meta property="og:description" content="Los postres que TikTok no deja de compartir, ahora con su propia vitrina. Pick-up en Col. San Francisco y delivery por zonas de San Salvador. Pide por WhatsApp.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1200&h=630&q=80">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Cupcake de avellana con crema de chocolate y bombón dorado, de Noisette Pâtisserie">
+  <meta property="og:locale" content="es_SV">
+  <meta property="og:site_name" content="Noisette Pâtisserie">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Noisette Pâtisserie — Postres de autor, hechos a mano">
+  <meta name="twitter:description" content="Los postres que TikTok no deja de compartir, ahora con su propia vitrina. Pick-up y delivery en San Salvador. Pide por WhatsApp.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Color del chrome del navegador en móvil -->
+  <meta name="theme-color" content="#FDFBF7">
+
+  <link rel="canonical" href="https://noisette-patisserie.netlify.app/">
+
+  <!-- Favicon inline (sin archivo extra en la demo) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A5%90%3C/text%3E%3C/svg%3E">
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- LCP: precarga responsive de la imagen del hero (móvil pide 600px, no 1000px) -->
+  <link rel="preload" as="image" fetchpriority="high"
+        href="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1000&q=80"
+        imagesrcset="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1000&q=80 1000w"
+        imagesizes="(min-width: 1024px) 540px, 72vw">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Schema.org — Bakery -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Noisette Pâtisserie",
+    "description": "Pâtisserie de autor en San Salvador desde 2014. Tartas, cannoli y postres de inspiración francesa por encargo, con pick-up y delivery por zonas.",
+    "url": "https://noisette-patisserie.netlify.app/",
+    "telephone": "+50372637242",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Colonia San Francisco",
+      "addressLocality": "San Salvador",
+      "addressCountry": "SV"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "San Salvador"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    ],
+    "servesCuisine": "French pastry",
+    "priceRange": "$$",
+    "foundingDate": "2014",
+    "image": "https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1200&h=630&q=80",
+    "sameAs": [
+      "https://www.instagram.com/noisette.sv",
+      "https://www.tiktok.com/@noisettesv"
+    ]
+  }
+  </script>
+
+  <!-- Analytics (activar cuando el cliente tenga GA4)
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-72637242"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-72637242');
+  </script>
+  -->
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido">Saltar a la colección</a>
+
+  <div class="nav-sentinel" aria-hidden="true"></div>
+
+  <header class="nav" id="inicio">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#inicio">Noisette</a>
+
+      <nav class="nav__links" aria-label="Navegación principal">
+        <a href="#coleccion">La colección</a>
+        <a href="#atelier">El atelier</a>
+        <a href="#como-pedir">Cómo pedir</a>
+      </nav>
+
+      <a class="btn btn--primary nav__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pedir&nbsp;<span aria-hidden="true">→</span></a>
+
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__drawer" id="drawer" hidden>
+      <nav aria-label="Menú móvil">
+        <a href="#coleccion">La colección</a>
+        <a href="#atelier">El atelier</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a href="#tiktok">Visto en TikTok</a>
+        <a class="btn btn--primary" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pedir por WhatsApp <span aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- 01 · HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <figure class="hero__media">
+          <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1000&q=80"
+               srcset="https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=600&q=80 600w, https://images.unsplash.com/photo-1603532648955-039310d9ed75?auto=format&fit=crop&w=1000&q=80 1000w"
+               sizes="(min-width: 1024px) 540px, 72vw"
+               alt="Cupcake de avellana con crema de chocolate, avellanas enteras y bombón dorado — el espíritu noisette"
+               width="1000" height="1500" fetchpriority="high">
+        </figure>
+
+        <div class="hero__copy">
+          <p class="label">Pâtisserie de autor · San Salvador · Desde 2014</p>
+          <p class="hero__brand">Noisette</p>
+          <h1>Postres de autor, hechos a mano</h1>
+          <p class="hero__sub">Tartas, cannoli y pequeñas joyas de inspiración francesa, por encargo: para recoger o con delivery por zonas.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pedir por WhatsApp <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#coleccion">Ver la colección</a>
+          </div>
+          <p class="hero__proof">Los postres virales de TikTok · 10+ años endulzando San Salvador</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · LA COLLECTION -->
+    <section class="collection section" id="coleccion">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="label label--line">La Collection · Nuestra colección</p>
+          <h2 class="title-italic">Pequeñas joyas para llevar</h2>
+          <p class="section__intro">Cada pieza sale del atelier el mismo día. Elige la tuya y pídela por WhatsApp con un toque.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrar la colección por categoría">
+          <button class="filter" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="filter" type="button" data-filter="tartas" aria-pressed="false">Tartas</button>
+          <button class="filter" type="button" data-filter="cannoli" aria-pressed="false">Cannoli</button>
+          <button class="filter" type="button" data-filter="brunch" aria-pressed="false">Brunch</button>
+          <button class="filter" type="button" data-filter="encargo" aria-pressed="false">Por encargo</button>
+        </div>
+
+        <div class="collection__grid reveal" data-stagger>
+
+          <article class="piece" data-category="tartas">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Tarta de limón cubierta de merengue flameado, recién cortada" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Tarte au citron</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Tarte%20au%20citron" target="_blank" rel="noopener" aria-label="Pedir Tarte au citron por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Tarta de limón con merengue flameado y crema de cítricos.</p>
+          </article>
+
+          <article class="piece" data-category="tartas">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1626803775151-61d756612f97?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Tarta de ganache de chocolate oscuro decorada con higos frescos y pistacho" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Tarte au chocolat</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Tarte%20au%20chocolat" target="_blank" rel="noopener" aria-label="Pedir Tarte au chocolat por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Tarta de chocolate oscuro con higos frescos y pistacho.</p>
+          </article>
+
+          <article class="piece" data-category="tartas">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1620980776848-84ac10194945?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Tartaletas de crema coronadas con fresas, frambuesas y arándanos" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Tartelettes de frutos rojos</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Tartelettes%20de%20frutos%20rojos" target="_blank" rel="noopener" aria-label="Pedir Tartelettes de frutos rojos por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Tartaletas de crema con fresas, frambuesas y arándanos.</p>
+          </article>
+
+          <article class="piece" data-category="cannoli">
+            <span class="piece__badge">El viral de TikTok</span>
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1746457454153-d6c60c7b04f9?auto=format&fit=crop&crop=right&w=800&h=800&q=80"
+                   alt="Dos cannoli crujientes rellenos de crema, uno con chispas de chocolate, presentados en caja" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Cannoli clásico</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Cannoli%20cl%C3%A1sico" target="_blank" rel="noopener" aria-label="Pedir Cannoli clásico por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Crujiente, relleno de crema dulce con chispas de chocolate.</p>
+          </article>
+
+          <article class="piece" data-category="cannoli">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1749767138348-2e5bf1cbcef2?auto=format&fit=crop&crop=bottom&w=800&h=800&q=80"
+                   alt="Mini cannoli con pistacho y naranja confitada apilados para compartir" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Mini cannoli para compartir</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Mini%20cannoli%20para%20compartir" target="_blank" rel="noopener" aria-label="Pedir Mini cannoli para compartir por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Cajas de mini cannoli para mesas dulces y reuniones.</p>
+          </article>
+
+          <article class="piece" data-category="brunch">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Croissants de mantequilla espolvoreados con azúcar glas" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Croissant au beurre</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Croissant%20au%20beurre" target="_blank" rel="noopener" aria-label="Pedir Croissant au beurre por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Croissant de mantequilla, hojaldrado a mano.</p>
+          </article>
+
+          <article class="piece" data-category="brunch">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Pain perdu caramelizado con banano, arándanos y miel" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Pain perdu</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Pain%20perdu" target="_blank" rel="noopener" aria-label="Pedir Pain perdu por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Torreja francesa de brioche con frutas y miel, el favorito del brunch.</p>
+          </article>
+
+          <article class="piece" data-category="brunch">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Vasitos de panna cotta con fresas frescas en frascos de vidrio" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Verrine de fresas</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Verrine%20de%20fresas" target="_blank" rel="noopener" aria-label="Pedir Verrine de fresas por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Vasitos de crema sedosa con fresas frescas.</p>
+          </article>
+
+          <article class="piece" data-category="encargo">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Torre de macarons en tonos rosa, lavanda, pistacho y amarillo" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Macarons de la maison</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Macarons%20de%20la%20maison" target="_blank" rel="noopener" aria-label="Pedir Macarons de la maison por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Macarons de la casa, en cajas de sabores de temporada.</p>
+          </article>
+
+          <article class="piece" data-category="encargo">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Rebanada de entremet de café y avellana con capas de bizcocho y crema" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Entremet café-avellana</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Entremet%20caf%C3%A9-avellana" target="_blank" rel="noopener" aria-label="Pedir Entremet café-avellana por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Pastel de capas finas de bizcocho, café y crema de avellana.</p>
+          </article>
+
+          <article class="piece" data-category="encargo">
+            <figure class="piece__media">
+              <img src="https://images.unsplash.com/photo-1623246123320-0d6636755796?auto=format&fit=crop&w=800&h=800&q=80"
+                   alt="Cupcakes de crema con galleta de waffle y caramelo" width="800" height="800" loading="lazy">
+            </figure>
+            <div class="piece__row">
+              <h3>Cupcakes artesanales</h3>
+              <a class="piece__cta" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20pedir%3A%20Cupcakes%20artesanales" target="_blank" rel="noopener" aria-label="Pedir Cupcakes artesanales por WhatsApp">Pedir <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="piece__desc">Por docena, con crema de vainilla y caramelo.</p>
+          </article>
+
+        </div>
+
+        <p class="collection__note reveal">
+          La disponibilidad cambia cada semana.
+          <a href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20%C2%BFqu%C3%A9%20postres%20hay%20disponibles%20hoy%3F" target="_blank" rel="noopener">Pregunta por el menú del día <span aria-hidden="true">→</span></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 03 · L'ATELIER -->
+    <section class="atelier section section--soft" id="atelier">
+      <div class="container atelier__inner">
+        <figure class="atelier__media reveal">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=80"
+               alt="Pastelero terminando un postre al detalle bajo lámparas de cobre en el taller"
+               width="900" height="1350" loading="lazy">
+        </figure>
+        <div class="atelier__copy reveal">
+          <p class="label label--line">L'Atelier · El taller · Desde 2014</p>
+          <h2 class="title-italic">El arte está en el detalle</h2>
+          <p>Noisette nació en 2014 con una idea simple: que un postre puede ser una pequeña obra. Más de una década después, cada pieza se sigue haciendo a mano, en tandas pequeñas, con la paciencia de la pâtisserie francesa y el sabor de casa.</p>
+          <ul class="atelier__points">
+            <li>Recetas de autor, perfeccionadas por más de 10 años</li>
+            <li>Ingredientes reales: mantequilla, fruta fresca, chocolate de verdad</li>
+            <li>Acabado de pâtisserie en cada entrega</li>
+          </ul>
+          <a class="btn btn--ghost" href="#coleccion">Conoce la colección</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · CÓMO PEDIR -->
+    <section class="order section" id="como-pedir">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="label label--line">Commander · Cómo pedir</p>
+          <h2 class="title-italic">Tu pedido, sin complicarte</h2>
+          <p class="section__intro">Elige cómo lo quieres recibir y escríbenos. Nosotros nos encargamos del resto.</p>
+        </header>
+
+        <div class="order__grid reveal" data-stagger>
+          <article class="order__card">
+            <p class="order__kicker">Opción 1</p>
+            <h3>Pick-up en el atelier</h3>
+            <p class="order__place">Colonia San Francisco, San Salvador</p>
+            <ul>
+              <li>Recoges tu pedido listo, en el horario que acordemos</li>
+              <li>Martes a domingo, 9:00 a.m. – 6:00 p.m.</li>
+              <li>Te compartimos la ubicación exacta por WhatsApp</li>
+            </ul>
+            <a class="btn btn--primary" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20hacer%20un%20pedido%20para%20recoger%20en%20Col.%20San%20Francisco." target="_blank" rel="noopener">Pedir para recoger <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="order__card">
+            <p class="order__kicker">Opción 2</p>
+            <h3>Delivery por zonas</h3>
+            <p class="order__place">San Salvador y alrededores</p>
+            <ul class="order__zones">
+              <li>Col. San Francisco</li>
+              <li>Escalón</li>
+              <li>San Benito</li>
+              <li>Santa Elena</li>
+              <li>Antiguo Cuscatlán</li>
+              <li>Merliot</li>
+            </ul>
+            <p class="order__fine">Costo de envío según la zona; te lo confirmamos al pedir.</p>
+            <a class="btn btn--primary" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20un%20pedido%20con%20delivery.%20Mi%20zona%20es%3A%20" target="_blank" rel="noopener">Pedir con delivery <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+
+        <aside class="order__notice reveal">
+          <p><strong>¿Encargo personalizado?</strong> Pasteles, mesas dulces y pedidos grandes se reciben con 3 días de anticipación.</p>
+          <a href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20cotizar%20un%20encargo%20personalizado." target="_blank" rel="noopener">Cotiza tu encargo <span aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 05 · VISTO EN TIKTOK -->
+    <section class="social section section--soft" id="tiktok">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="label label--line">Vu sur TikTok · Visto en TikTok</p>
+          <h2 class="title-italic">Los postres que TikTok no deja de compartir</h2>
+          <p class="section__intro">El detrás de cámaras del atelier, los cortes en cámara lenta y los favoritos de la comunidad.</p>
+        </header>
+
+        <div class="social__phones reveal" data-stagger>
+          <figure class="phone">
+            <img src="https://images.unsplash.com/photo-1612201142855-7873bc1661b4?auto=format&fit=crop&w=400&h=720&q=80"
+                 alt="Macarons en tonos rosa pastel con listón de seda" width="400" height="720" loading="lazy">
+            <figcaption>El unboxing de macarons</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="https://images.unsplash.com/photo-1614145121029-83a9f7b68bf4?auto=format&fit=crop&w=400&h=720&q=80"
+                 alt="Tartaletas de frutos rojos suspendidas en el aire bajo una lluvia de azúcar glas" width="400" height="720" loading="lazy">
+            <figcaption>La lluvia de azúcar viral</figcaption>
+          </figure>
+          <figure class="phone">
+            <img src="https://images.unsplash.com/photo-1619985632461-f33748ef8f3e?auto=format&fit=crop&w=400&h=720&q=80"
+                 alt="Rebanada de cheesecake de frambuesa con frutas frescas" width="400" height="720" loading="lazy">
+            <figcaption>El corte perfecto</figcaption>
+          </figure>
+        </div>
+
+        <p class="social__handles reveal">
+          Síguenos:
+          <a href="https://www.tiktok.com/@noisettesv" target="_blank" rel="noopener">TikTok @noisettesv</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.instagram.com/noisette.sv" target="_blank" rel="noopener">Instagram @noisette.sv</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- 06 · CTA PRINCIPAL -->
+    <section class="cta section" id="pedir">
+      <div class="container cta__inner reveal">
+        <p class="label label--light">C'est l'heure · Es hora</p>
+        <h2 class="title-italic">Endulza tu semana</h2>
+        <p class="cta__sub">Cuéntanos qué se te antoja y lo preparamos en el atelier.</p>
+        <a class="btn btn--primary btn--lg" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pedir ahora <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 07 · INFO + FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <p class="footer__logo">Noisette</p>
+        <p>Pâtisserie de autor: pastelería artesanal francesa en San Salvador, desde 2014.</p>
+        <p class="footer__social">
+          <a href="https://www.instagram.com/noisette.sv" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.tiktok.com/@noisettesv" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.facebook.com/noisette.sv" target="_blank" rel="noopener">Facebook</a>
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Pick-up</h3>
+        <p>Colonia San Francisco<br>San Salvador, El Salvador</p>
+        <p>Martes a domingo<br>9:00 a.m. – 6:00 p.m.</p>
+      </div>
+
+      <div>
+        <h3 class="footer__title">Delivery</h3>
+        <p>Col. San Francisco · Escalón · San Benito · Santa Elena · Antiguo Cuscatlán · Merliot</p>
+        <p><a href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20un%20pedido%20con%20delivery.%20Mi%20zona%20es%3A%20" target="_blank" rel="noopener">Pedir por WhatsApp <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© 2026 Noisette Pâtisserie · San Salvador, El Salvador</p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flotante -->
+  <a class="wa-float" href="https://wa.me/50372637242?text=Hola%20Noisette%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener" aria-label="Pedir por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7L4.6 28l6.3-1.6c1.9 1 4 1.6 6.1 1.6 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-3.7 1 1-3.6-.3-.4c-1.2-1.7-1.9-3.7-1.9-5.8 0-5.4 4.8-9.8 10.7-9.8s10.7 4.4 10.7 9.8-4.8 9.9-10.7 9.9zm5.9-7.3c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1.1-1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.7-1-.9-1.6-2-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2.1-.4 0-.6-.1-.2-.7-1.8-1-2.4-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.6 5.6 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

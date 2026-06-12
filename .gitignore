@@ -1,0 +1,27 @@
+# ============================================================
+# Noisette Pâtisserie — .gitignore
+# Publica solo el sitio (index.html, css/, js/, assets).
+# Los archivos internos de LPZ NO van al repositorio/Netlify.
+# ============================================================
+
+# --- Documentos internos LPZ (no publicar) ---
+planificacion-demo.md
+CLAUDE.md
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editores / IDE ---
+.vscode/
+.idea/
+*.sublime-*
+*~
+
+# --- Logs y temporales ---
+*.log
+*.tmp
+
+# --- Node (por si se usa alguna herramienta de build) ---
+node_modules/
